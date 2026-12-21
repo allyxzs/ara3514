@@ -1,0 +1,10 @@
+name: ara3514
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Shutter Speed & Motion Practice Coach — plans a gentle practice routine for motion frames: sessions, frames, review time and a 4-week goal (ARA 3514, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3514:
+    main: src/main.cr
