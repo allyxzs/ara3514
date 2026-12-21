@@ -1,0 +1,33 @@
+{
+ "n": 3514,
+ "name": "Shutter Speed & Motion Practice Coach",
+ "function": "plans a gentle practice routine for motion frames: sessions, frames, review time and a 4-week goal",
+ "palette": "#fb7185",
+ "layout": "split",
+ "port": 35140,
+ "defaults": [
+  3.0,
+  18.0,
+  40.0,
+  25.0
+ ],
+ "result": [
+  0.9,
+  120.0,
+  13.5,
+  12.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Frames per session",
+  "Review share (%)"
+ ],
+ "outputs": [
+  "Practice hours per week",
+  "Frames per week",
+  "Review minutes per week",
+  "4-week sessions goal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"18\" y=\"30\" width=\"84\" height=\"60\" rx=\"10\" fill=\"none\" stroke=\"#fb7185\" stroke-width=\"8\"/><path d=\"M30 90 L62 30 M58 90 L90 30\" stroke=\"#fb7185\" stroke-width=\"7\"/></svg>"
+}
